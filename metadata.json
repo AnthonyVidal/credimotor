@@ -1,0 +1,5 @@
+{
+  "name": "Remix: CREDIMOTOR - Simulador y Solicitud de Crédito Vehicular",
+  "description": "Prototipo funcional para la simulación de créditos vehiculares y gestión de solicitudes con validación documental.",
+  "requestFramePermissions": []
+}
